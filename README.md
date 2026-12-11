@@ -7,7 +7,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Pursuing a **B.Tech in Computer Science (Class of 2028)** and building practical skills through hands-on projects.
+- 🎓 Pursuing a **B.Tech in CSE (AI & ML) '28** and building practical skills through hands-on projects.
 - 🌐 Create responsive web experiences with **React, JavaScript, HTML, and CSS**, including study and note-taking apps.
 - 📊 Explore data and machine learning through projects such as **crop-yield prediction** and **fitness analytics**.
 - 🐍 Strengthen my Python skills with mini-projects in automation, data handling, and problem-solving.
@@ -128,7 +128,7 @@
         <li>Run the service with MongoDB and Docker.</li>
       </ul>
       <a href="https://github.com/Badal-06/payment"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Payment API repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Payment App"></a>
+      <a href="https://github.com/Badal-06/payment"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Payment App"></a>
     </td>
   </tr>
 </table>
