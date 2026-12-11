@@ -19,26 +19,24 @@
 ### 🧠 Tech Stack
 
 #### 💻 Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 #### 🎨 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 #### 🗄️ Backend & Databases
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![IndexedDB](https://img.shields.io/badge/IndexedDB-4B8BBE?style=for-the-badge&logo=databricks&logoColor=white) ![LocalStorage](https://img.shields.io/badge/LocalStorage-555555?style=for-the-badge)
-
-#### 📊 Data Analysis & BI
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=python&logoColor=black) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![IndexedDB](https://img.shields.io/badge/IndexedDB-4B8BBE?style=for-the-badge&logo=databricks&logoColor=white) ![LocalStorage](https://img.shields.io/badge/LocalStorage-555555?style=for-the-badge)
 
 #### 🤖 AI & ML
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=python&logoColor=black) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 #### ⚙️ DevOps & MLOps Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 #### 🔌 IoT & Embedded
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
+Exploring embedded projects with Arduino and C/C++.
 
 ---
 
@@ -56,9 +54,7 @@
         <li>View documents, track reading progress, and resume where you left off.</li>
         <li>Ask questions about study material with a retrieval-augmented AI assistant.</li>
       </ul>
-      <p><strong>My contributions</strong><br>Implemented the RAG pipeline and vector retrieval, integrated Gemini, developed prompts and AI chatbots, created n8n automations, and contributed to DevOps.</p>
       <a href="https://github.com/Badal-06/StudyVault"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore StudyVault repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="https://studyvault-eight-mu.vercel.app"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🌾 Crop Yield ML Internship Project</h3>
@@ -71,7 +67,6 @@
         <li>Review model performance with MAE, RMSE, and R² metrics.</li>
       </ul>
       <a href="https://github.com/Badal-06/Crop_yield_ML_internship_Project"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Crop Yield ML repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="https://crop-yield-prediction-web.streamlit.app"></a>
     </td>
   </tr>
   <tr>
@@ -98,7 +93,6 @@
         <li>Explores everyday utilities such as a file organizer and expense tracker.</li>
       </ul>
       <a href="https://github.com/Badal-06/Python_Projects"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Python Projects repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Add Python Projects live demo URL"></a>
     </td>
   </tr>
   <tr>
@@ -113,21 +107,18 @@
         <li>Keep notes available after a page refresh with browser storage.</li>
       </ul>
       <a href="https://github.com/Badal-06/Notes-Saver-App"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Notes Saver App repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="https://badal-06.github.io/Notes-Saver-App"></a>
     </td>
     <td width="50%" valign="top">
-      <h3>💳 Payment </h3>
-      <p>A Spring Boot payment-workflow project with card management and transaction operations.</p>
-      <p><strong>My contribution</strong><br>I contributed frontend and backend modifications, database integration, Docker networking and Compose, Docker Hub publishing, Jenkins and GitHub Actions, Kubernetes deployment, and end-to-end testing.</p>
-      <p><strong>Tools</strong><br>Java · Spring Boot · MongoDB · Maven · Docker · Jenkins · Postman</p>
+      <h3>📖 StudyPlus</h3>
+      <p>A lightweight, study-focused web app designed to help students stay organized and focused.</p>
+      <p><strong>Tools</strong><br>HTML5 · CSS3 · JavaScript</p>
       <p><strong>Key features</strong></p>
       <ul>
-        <li>Manage cards and initiate, verify, refund, and schedule recurring payments.</li>
-        <li>Check transaction status and history, set spending limits, and cancel pending transactions.</li>
-        <li>Run the service with MongoDB and Docker.</li>
+        <li>Provides a clean, distraction-free study interface.</li>
+        <li>Uses a fast, lightweight layout that adapts to mobile and desktop.</li>
+        <li>Organizes study content in a simple, accessible experience.</li>
       </ul>
-      <a href="https://github.com/Badal-06/payment"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Payment API repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Add Payment API live demo URL"></a>
+      <a href="https://github.com/Badal-06/StudyPlus"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore StudyPlus repository"></a>
     </td>
   </tr>
 </table>
