@@ -128,7 +128,7 @@
         <li>Run the service with MongoDB and Docker.</li>
       </ul>
       <a href="https://github.com/Badal-06/payment"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Payment API repository"></a>
-      <a href="https://github.com/Badal-06/payment"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Payment App"></a>
+      <a href="https://payment-app.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Payment App"></a>
     </td>
   </tr>
 </table>
