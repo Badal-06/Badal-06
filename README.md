@@ -58,7 +58,7 @@ Locate anybody with his/her number that tell you the country and carrier of numb
 ## 🐍 Snake Contribution Animation
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Badal-06/PYTHON/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/Badal-06/Badal-06/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
 
 ---
