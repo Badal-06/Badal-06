@@ -58,7 +58,7 @@
       </ul>
       <p><strong>My contributions</strong><br>Implemented the RAG pipeline and vector retrieval, integrated Gemini, developed prompts and AI chatbots, created n8n automations, and contributed to DevOps.</p>
       <a href="https://github.com/Badal-06/StudyVault"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore StudyVault repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="https://studyvault-eight-mu.vercel.app"></a>
+      <a href="https://studyvault-eight-mu.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open StudyVault live demo"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🌾 Crop Yield ML Internship Project</h3>
@@ -71,7 +71,7 @@
         <li>Review model performance with MAE, RMSE, and R² metrics.</li>
       </ul>
       <a href="https://github.com/Badal-06/Crop_yield_ML_internship_Project"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Crop Yield ML repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="https://crop-yield-prediction-web.streamlit.app"></a>
+      <a href="https://crop-yield-prediction-web.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Crop Yield ML Internship Project"></a>
     </td>
   </tr>
   <tr>
@@ -86,6 +86,7 @@
         <li>Filter dashboard views and export charts or tables for reporting.</li>
       </ul>
       <a href="https://github.com/Badal-06/Gym-Performance-Analytics"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Gym Performance Analytics repository"></a>
+      <a href="https://badal-06.github.io/Gym-Performance-Analytics"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Gym-Performance-Analytics"></a>
     </td>
     <td width="50%" valign="top">
       <h3>🐍 Python Projects</h3>
@@ -98,7 +99,7 @@
         <li>Explores everyday utilities such as a file organizer and expense tracker.</li>
       </ul>
       <a href="https://github.com/Badal-06/Python_Projects"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Python Projects repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Add Python Projects live demo URL"></a>
+      <a href="https://badal-06.github.io/Python_Projects"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Python Projects"></a>
     </td>
   </tr>
   <tr>
@@ -113,7 +114,7 @@
         <li>Keep notes available after a page refresh with browser storage.</li>
       </ul>
       <a href="https://github.com/Badal-06/Notes-Saver-App"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Notes Saver App repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="https://badal-06.github.io/Notes-Saver-App"></a>
+      <a href="https://badal-06.github.io/Notes-Saver-App"><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Note Saver App"></a>
     </td>
     <td width="50%" valign="top">
       <h3>💳 Payment </h3>
@@ -127,7 +128,7 @@
         <li>Run the service with MongoDB and Docker.</li>
       </ul>
       <a href="https://github.com/Badal-06/payment"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Payment API repository"></a>
-      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Add Payment API live demo URL"></a>
+      <a href=""><img src="https://img.shields.io/badge/Live_Demo-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Payment App"></a>
     </td>
   </tr>
 </table>
