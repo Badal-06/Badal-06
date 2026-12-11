@@ -45,13 +45,12 @@
 
 ### 🚀 Notable Projects
 
-#### 🤖 Automatic Message Sender  
-
-This will help you to send specific message to someone in a loop. Just writing  4 line code 😉.
-
-#### 📞 Phone Number Locator  
-
-Locate anybody with his/her number that tell you the country and carrier of number ☎️.
+- **[StudyVault](https://github.com/Badal-06/StudyVault)** — A local-first academic workspace for organizing study materials, tracking reading progress, and getting help from an AI-powered assistant.
+- **[Crop Yield ML Internship Project](https://github.com/Badal-06/Crop_yield_ML_internship_Project)** — A machine-learning project that predicts crop yields.
+- **[Gym Performance Analytics](https://github.com/Badal-06/Gym-Performance-Analytics)** — An internship project exploring gym performance data through analytics and visual dashboards.
+- **[Python Projects](https://github.com/Badal-06/Python_Projects)** — A collection of Python mini-projects showcasing different programming concepts and libraries.
+- **[Notes Saver App](https://github.com/Badal-06/Notes-Saver-App)** — A React app for creating and saving notes.
+- **[StudyPlus](https://github.com/Badal-06/StudyPlus)** — A lightweight study-focused web app designed to help students stay organized and productive.
 
 ---
 
